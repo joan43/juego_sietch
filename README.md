@@ -12,8 +12,8 @@ La aplicación no necesita instalar dependencias externas. El código del juego 
 
 ## 2. Instalación y ejecución
 
-1. Descomprimir `Sietch_Fremen_App.zip`.
-2. Abrir una terminal dentro de la carpeta `Sietch_Fremen_App`.
+1. clonar el repositorio.
+2. Abrir una terminal dentro de la carpeta `juego_sietch`.
 3. Iniciar el servidor local:
 
    ```bash
@@ -50,7 +50,7 @@ Las pruebas verifican el mantenimiento de recursos, los límites del dominio, el
 ## 4. Organización del código
 
 ```text
-Sietch_Fremen_App/
+juego_sietch/
 ├── index.html
 ├── styles.css
 ├── package.json
